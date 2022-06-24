@@ -1,0 +1,1 @@
+$P(T) = 1-\theta  \qquad  \because (Bernoulli \; trial)$
